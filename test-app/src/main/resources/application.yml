@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: test-app
+  profiles:
+    active: dev
